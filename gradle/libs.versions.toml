@@ -20,7 +20,7 @@ compose-viewmodel = "2.9.4"
 
 kotlin-serialization-json = "1.9.0"
 
-coil-kt = "3.3.0"
+coil-kt = "3.7.0"
 koin = "4.1.1"
 
 ksp = "2.3.15"
